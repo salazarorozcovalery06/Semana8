@@ -1,0 +1,18 @@
+Al usar el comando 
+
+echo "1. Proteger contraseñas" > buenas-practicas.txt
+echo "2. No compartir credenciales" >> buenas-practicas.txt
+echo "3. Mantener software actualizado" >> buenas-practicas.txt
+cat buenas-practicas.txt
+
+cometí un error, y fue agregar otro texto en el archivo 
+y al momento de intentar guardar no coincidían y tuve
+que usar la opción overwrite.
+
+Este comando
+
+uname -a
+whoami
+
+No lo pude usar, debido que es un comando para Linux
+y yo estoy desde Windows
